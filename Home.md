@@ -2,8 +2,6 @@
 
 This guide explains how the game code works and how to make modifications. 
 
-Link to Codebase: https://github.com/emberlzhang/task_spaceships-aliens_twostep
-
 Link to Task: http://spaceships-aliens.vercel.app/
 
 ## How the Game Code Works
