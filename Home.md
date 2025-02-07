@@ -2,8 +2,6 @@
 
 This guide explains how the game code works and how to make modifications. 
 
-Link to Task: http://spaceships-aliens.vercel.app/
-
 ## How the Game Code Works
 This game involves different stages, rounds, and player actions. The player can make choices, earn rewards, and progress through various stages. The code controls game logic, tracks progress, and handles rewards.
 
